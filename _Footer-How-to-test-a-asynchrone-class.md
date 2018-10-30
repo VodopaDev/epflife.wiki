@@ -19,6 +19,6 @@ Tell the mainactivity once it's done :
 Just register the ressource in your @Before function : 
         `IdlingRegistry.getInstance().register(mActivityRule.getActivity().getCountingIdlingResource());`
 
-:information_source: You need to do a test on a OnView if you want your test to wait !
+:information_source: You need to do a test on a OnView if you want your test to wait (if needed) !
 
 The test will start waiting when he sees a increment. And stops waiting on decrement.
